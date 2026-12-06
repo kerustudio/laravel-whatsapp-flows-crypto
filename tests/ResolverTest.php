@@ -79,7 +79,7 @@ it('serves a different key per tenant through a custom resolver', function (): v
 });
 
 it('lets apps replace the app secret resolver', function (): void {
-    app()->instance(AppSecretResolver::class, new readonly class implements AppSecretResolver
+    app()->instance(AppSecretResolver::class, new class implements AppSecretResolver
     {
         public function resolve(Request $request): SignatureVerifier
         {
