@@ -59,12 +59,12 @@ it('accepts previous app secrets during a rotation', function (): void {
 it('serves a different key per tenant through a custom resolver', function (): void {
     $tenantKeys = ['acme' => KeyPair::generate(), 'globex' => KeyPair::generate()];
 
-    app()->instance(PrivateKeyResolver::class, new readonly class($tenantKeys) implements PrivateKeyResolver
+    app()->instance(PrivateKeyResolver::class, new class($tenantKeys) implements PrivateKeyResolver
     {
         /**
          * @param  array<string, KeyPair>  $keys
          */
-        public function __construct(private array $keys) {}
+        public function __construct(private readonly array $keys) {}
 
         public function resolve(Request $request): PrivateKey
         {
