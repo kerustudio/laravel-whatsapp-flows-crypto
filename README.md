@@ -14,6 +14,8 @@ Laravel integration for [`kerustudio/whatsapp-flows-crypto-php`](https://github.
 - generates keys with an Artisan command,
 - lets you test your flows end to end with encrypted, signed requests.
 
+> An open-source community package by [Keru Studios](https://github.com/kerustudio), built for Meta's official WhatsApp Flows.
+
 It does not build, publish or send flows.
 
 ## Installation
@@ -202,3 +204,7 @@ Maintained by [Keru Studios](https://github.com/kerustudio).
 ## License
 
 The MIT License (MIT). See [LICENSE](LICENSE).
+
+## Disclaimer
+
+This is a community package, maintained by Keru Studios. It is not affiliated with, endorsed by or sponsored by Meta Platforms, Inc. WhatsApp and Meta are trademarks of Meta Platforms, Inc.
